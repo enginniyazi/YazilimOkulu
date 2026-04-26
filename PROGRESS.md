@@ -17,9 +17,10 @@ Bu dosya projenin teknik adımlarını mikro seviyede takip etmek için oluştur
 ## 🏃 [Phase 2] Persistence & API Features - %0 (Sıradaki)
 
 ### 2.1. Database & EF Core Kurulumu
-- [ ] **EF Core Paketleri**: `Npgsql.EntityFrameworkCore.PostgreSQL` ve `Design` paketlerinin CPM'e eklenmesi.
-- [ ] **DbContext**: `YazilimOkuluDbContext` sınıfının `Persistence` katmanında oluşturulması.
-- [ ] **Fluent API**: Varlıkların (Entities) veritabanı haritalama ayarları (MaxLength, Relations vb.).
+- [x] **EF Core Paketleri**: Merkezi paket yönetimi (CPM) ile projelere dahil edildi.
+- [x] **DbContext**: `YazilimOkuluDbContext` ve DI kaydı tamamlandı.
+- [x] **Fluent API**: `Course`, `Article`, `Category` için özel konfigürasyonlar yazıldı.
+- [x] **Boilerplate Cleanup**: `Class1.cs` ve `WeatherForecast` yapıları temizlendi.
 
 ### 2.2. Migrations & Seed
 - [ ] **Initial Migration**: İlk veritabanı şemasının kod tarafında oluşturulması.
