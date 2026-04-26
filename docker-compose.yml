@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:17
+    container_name: YazilimOkulu_Db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: your_password_here
+      POSTGRES_DB: YazilimOkuluDb
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

@@ -80,6 +80,29 @@ namespace YazilimOkulu.Persistence.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Categories");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = new Guid("a1a1a1a1-a1a1-a1a1-a1a1-a1a1a1a1a1a1"),
+                            CreatedDate = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Modern Backend Teknolojileri",
+                            Name = ".NET & Backend"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2b2b2b2-b2b2-b2b2-b2b2-b2b2b2b2b2b2"),
+                            CreatedDate = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Modern Web Arayüzleri",
+                            Name = "Frontend & UI/UX"
+                        },
+                        new
+                        {
+                            Id = new Guid("c3c3c3c3-c3c3-c3c3-c3c3-c3c3c3c3c3c3"),
+                            CreatedDate = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Cross-Platform Mobil Çözümler",
+                            Name = "Mobile Development"
+                        });
                 });
 
             modelBuilder.Entity("YazilimOkulu.Domain.Entities.Course", b =>

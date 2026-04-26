@@ -23,9 +23,10 @@ Bu dosya projenin teknik adımlarını mikro seviyede takip etmek için oluştur
 - [x] **Boilerplate Cleanup**: `Class1.cs` ve `WeatherForecast` yapıları temizlendi.
 
 ### 2.2. Migrations & Seed
-- [ ] **Initial Migration**: İlk veritabanı şemasının kod tarafında oluşturulması.
-- [ ] **Database Update**: Şemanın PostgreSQL veritabanına yansıtılması.
-- [ ] **Seed Data**: Test için temel kategorilerin veritabanına otomatik eklenmesi.
+- [x] **Initial Migration**: Veritabanı şeması oluşturuldu.
+- [x] **Database Context**: Docker PostgreSQL (v17) konteyneri ayağa kaldırıldı.
+- [x] **Database Update**: Migration'lar fiziksel veritabanına uygulandı.
+- [x] **Seed Data**: Temel kategoriler veritabanına eklendi.
 
 ---
 
